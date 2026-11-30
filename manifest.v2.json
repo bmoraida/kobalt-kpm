@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "id": "kobalt-home",
+  "name": "Kobalt home builds",
+  "description": "Personal Kindle builds of Kobalt",
+  "packages": {
+    "kobalt": {
+      "artifacts": [
+        {
+          "url": "packages/kobalt/artifacts/kobalt_1.0.211367_kindlehf.kpkg",
+          "version": [
+            1,
+            0,
+            211367
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ],
+      "name": "Kobalt",
+      "author": "Kobalt contributors",
+      "description": "Personal Kobalt beta.11 preview for first-generation Kindle Colorsoft on firmware 5.20.1"
+    }
+  }
+}
