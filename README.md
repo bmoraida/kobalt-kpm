@@ -7,15 +7,14 @@ contains the platform and build work for upstream review.
 
 ## Compatibility
 
-This preview targets the first-generation Kindle Colorsoft and was audited
-against stock firmware 5.20.1 under ARM userspace emulation. The RGBX layout
-was measured on a physical Colorsoft and exercised by a framebuffer
-regression test. A physical launch of this specific replacement package
-still needs confirmation.
+This preview targets the first-generation Kindle Colorsoft. Firmware 5.20.1
+passed ARM userspace testing. A first-generation Colorsoft on 5.20.2 with
+the Vera jailbreak was reported working on hardware. These versions record
+test coverage and are not a firmware requirement.
 
 | Device | Status for this package |
 | --- | --- |
-| First-generation Colorsoft, firmware 5.20.1 | Preview target with stock-runtime smoke coverage. |
+| First-generation Colorsoft | Preview target. Firmware 5.20.1 passed emulation; 5.20.2 was reported working on hardware. |
 | Standard PW5, PW4 and the 2019 and 2022 Basics | The code has model adapters and an independent upstream ZIP path. This Colorsoft package has no validation on these devices. |
 | PW5 Signature Edition, PW6, newer Basics, Scribe and later color models | No support claim for this package. Check the exact model and firmware before adding support. |
 | PW3 on softfp firmware | Requires its separate softfp build and SDK. |
@@ -48,6 +47,10 @@ publicly readable before these steps work. [KPM issue #5](https://github.com/Kin
 3. In the Kindle’s SSH shell, add the GitHub feed and check that
    **Kobalt home builds** appears in the repository list.
 
+   If `kpm list-repo` already shows `kobalt-home` at the former Forgejo
+   address, run `/var/local/kmc/bin/kpm remove-repo kobalt-home` first.
+   Both URLs use the same repository ID.
+
    ```sh
    /var/local/kmc/bin/kpm add-repo 'https://raw.githubusercontent.com/bmoraida/kobalt-kpm/main/manifest.v2.json'
    /var/local/kmc/bin/kpm list-repo
@@ -64,13 +67,16 @@ publicly readable before these steps work. [KPM issue #5](https://github.com/Kin
 5. In Jobman, tap **Disable Wi-Fi SSH**, then open Kobalt from the Kindle
    Library.
 
-For later updates, exit Kobalt. Run `;kpm update` and then
-`;kpm install kobalt` from Kindle Home search.
+For later updates, exit Kobalt to Kindle Home. Run `;kpm update`, then
+`;kpm upgrade` in the Home search bar. This upgrades all installed KPM
+packages. To update only Kobalt, run `;kpm install kobalt` after refreshing
+the package index.
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211370`. This build shows
-**Unofficial Kindle build** beneath the version in About. Verify the
+Manifest v2 lists one artifact, KPM version `1.0.211371`. This build shows
+**Unofficial Kindle build** in About, follows the selected theme for the
+Library Wi-Fi icon, and directs updates through Kindle Home. Verify the
 package against [SHA256SUMS](SHA256SUMS). The embedded build metadata
 identifies the source revision used for the package.
 

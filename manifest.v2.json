@@ -7,11 +7,11 @@
     "kobalt": {
       "artifacts": [
         {
-          "url": "packages/kobalt/artifacts/kobalt_1.0.211370_kindlehf.kpkg",
+          "url": "packages/kobalt/artifacts/kobalt_1.0.211371_kindlehf.kpkg",
           "version": [
             1,
             0,
-            211370
+            211371
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -21,7 +21,7 @@
       ],
       "name": "Kobalt",
       "author": "Kobalt contributors",
-      "description": "Personal Kobalt beta.11 preview for first-generation Kindle Colorsoft on firmware 5.20.1"
+      "description": "Personal Kobalt beta.11 preview for first-generation Kindle Colorsoft"
     }
   }
 }
