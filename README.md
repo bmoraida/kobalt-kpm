@@ -74,11 +74,16 @@ the package index.
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211371`. This build shows
+Manifest v2 lists one artifact, KPM version `1.0.211372`. This build shows
 **Unofficial Kindle build** in About, follows the selected theme for the
-Library Wi-Fi icon, and directs updates through Kindle Home. Verify the
-package against [SHA256SUMS](SHA256SUMS). The embedded build metadata
-identifies the source revision used for the package.
+Library Wi-Fi icon, pulses its segments while connecting, and directs updates
+through Kindle Home. It also adds a reader Wi-Fi indicator, retries background
+KOSync after Wi-Fi is ready on wake, and restores Exit Kobalt to the book menu.
+Verify the package against [SHA256SUMS](SHA256SUMS).
+
+[Source for this build](https://github.com/bmoraida/kobalt/tree/defbe717d46c97cc4deca79d1e51f66cc5066bab)
+includes the [dependency pins](https://github.com/bmoraida/kobalt/tree/defbe717d46c97cc4deca79d1e51f66cc5066bab/dependencies)
+and [Kindle build instructions](https://github.com/bmoraida/kobalt/blob/defbe717d46c97cc4deca79d1e51f66cc5066bab/doc/building.md#kindle).
 
 Release downloads, when available, are listed under
 [GitHub Releases](https://github.com/bmoraida/kobalt-kpm/releases).

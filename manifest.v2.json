@@ -7,11 +7,11 @@
     "kobalt": {
       "artifacts": [
         {
-          "url": "packages/kobalt/artifacts/kobalt_1.0.211371_kindlehf.kpkg",
+          "url": "packages/kobalt/artifacts/kobalt_1.0.211372_kindlehf.kpkg",
           "version": [
             1,
             0,
-            211371
+            211372
           ],
           "dependencies": [],
           "supported_platforms": [
