@@ -69,9 +69,10 @@ For later updates, exit Kobalt. Run `;kpm update` and then
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211367`. Verify the file
-against [SHA256SUMS](SHA256SUMS). The embedded build metadata identifies
-the upstream commit and source modifications used for this package.
+Manifest v2 lists one artifact, KPM version `1.0.211370`. This build shows
+**Unofficial Kindle build** beneath the version in About. Verify the
+package against [SHA256SUMS](SHA256SUMS). The embedded build metadata
+identifies the source revision used for the package.
 
 Release downloads, when available, are listed under
 [GitHub Releases](https://github.com/bmoraida/kobalt-kpm/releases).
