@@ -47,10 +47,6 @@ publicly readable before these steps work. [KPM issue #5](https://github.com/Kin
 3. In the Kindle’s SSH shell, add the GitHub feed and check that
    **Kobalt home builds** appears in the repository list.
 
-   If `kpm list-repo` already shows `kobalt-home` at the former Forgejo
-   address, run `/var/local/kmc/bin/kpm remove-repo kobalt-home` first.
-   Both URLs use the same repository ID.
-
    ```sh
    /var/local/kmc/bin/kpm add-repo 'https://raw.githubusercontent.com/bmoraida/kobalt-kpm/main/manifest.v2.json'
    /var/local/kmc/bin/kpm list-repo
@@ -74,11 +70,11 @@ the package index.
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211372`. This build shows
+Manifest v2 lists one artifact, KPM version `1.0.211373`. This build shows
 **Unofficial Kindle build** in About, follows the selected theme for the
 Library Wi-Fi icon, pulses its segments while connecting, and directs updates
 through Kindle Home. It also adds a reader Wi-Fi indicator, retries background
-KOSync after Wi-Fi is ready on wake, and restores Exit Kobalt to the book menu.
+KOSync after Wi-Fi is ready on wake, and moves Exit Kobalt into the Settings list, below Sync and About.
 Verify the package against [SHA256SUMS](SHA256SUMS).
 
 [Source for this build](https://github.com/bmoraida/kobalt/tree/defbe717d46c97cc4deca79d1e51f66cc5066bab)
