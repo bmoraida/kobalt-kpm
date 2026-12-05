@@ -70,16 +70,20 @@ the package index.
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211373`. This build shows
+Manifest v2 lists one artifact, KPM version `1.0.211375`. This build shows
 **Unofficial Kindle build** in About, follows the selected theme for the
 Library Wi-Fi icon, pulses its segments while connecting, and directs updates
 through Kindle Home. It also adds a reader Wi-Fi indicator, retries background
 KOSync after Wi-Fi is ready on wake, and moves Exit Kobalt into the Settings list, below Sync and About.
+It adds Storyteller: sign in under **Sync** with a password or API token to
+sync reading progress (the server must offer Progress Sync v3), and use
+**Storyteller** in the Library **More** menu to browse and download EPUBs.
 Verify the package against [SHA256SUMS](SHA256SUMS).
 
-[Source for this build](https://github.com/bmoraida/kobalt/tree/defbe717d46c97cc4deca79d1e51f66cc5066bab)
-includes the [dependency pins](https://github.com/bmoraida/kobalt/tree/defbe717d46c97cc4deca79d1e51f66cc5066bab/dependencies)
-and [Kindle build instructions](https://github.com/bmoraida/kobalt/blob/defbe717d46c97cc4deca79d1e51f66cc5066bab/doc/building.md#kindle).
+This build is based on [commit f61c0d5e](https://github.com/bmoraida/kobalt/tree/f61c0d5e) of the personal Kindle branch. The Storyteller
+changes are not yet committed to the source repository. The base commit includes the
+[dependency pins](https://github.com/bmoraida/kobalt/tree/f61c0d5e/dependencies) and
+[Kindle build instructions](https://github.com/bmoraida/kobalt/blob/f61c0d5e/doc/building.md#kindle).
 
 Release downloads, when available, are listed under
 [GitHub Releases](https://github.com/bmoraida/kobalt-kpm/releases).
