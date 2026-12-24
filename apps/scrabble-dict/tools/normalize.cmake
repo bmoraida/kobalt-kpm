@@ -1,0 +1,16 @@
+# cmake -DINPUT=data/enable2k.txt -DOUTPUT=words.txt -P tools/normalize.cmake
+# Verifies the pinned upstream file, then writes it uppercased and sorted.
+set(expected "2262de288ddc2b2ccfb2e46119fb25f02311af5ba1e1a77802817b76268dff99")
+file(SHA256 "${INPUT}" digest)
+if(NOT digest STREQUAL expected)
+    message(FATAL_ERROR "Unexpected word list checksum: ${digest}")
+endif()
+file(STRINGS "${INPUT}" words REGEX "^[a-z]+$")
+list(LENGTH words count)
+if(NOT count EQUAL 173528)
+    message(FATAL_ERROR "Unexpected word count: ${count}")
+endif()
+string(TOUPPER "${words}" words)
+list(SORT words)
+list(JOIN words "\n" text)
+file(WRITE "${OUTPUT}" "${text}\n")

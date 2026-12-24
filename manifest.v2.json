@@ -1,0 +1,46 @@
+{
+  "manifest_version": 2,
+  "id": "kobalt-home",
+  "name": "Kobalt home builds",
+  "description": "Personal Kindle builds of Kobalt",
+  "packages": {
+    "kobalt": {
+      "artifacts": [
+        {
+          "url": "https://github.com/bmoraida/kobalt-kpm/releases/download/kobalt-1.0.211785/kobalt_1.0.211785_kindlehf.kpkg",
+          "version": [
+            1,
+            0,
+            211785
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ],
+      "name": "Kobalt",
+      "author": "Kobalt contributors",
+      "description": "Personal Kobalt nightly build for Kindle, first-generation Colorsoft preview"
+    },
+    "scrabble-dict": {
+      "artifacts": [
+        {
+          "url": "packages/scrabble-dict/artifacts/scrabble-dict_1.6.0_kindlehf.kpkg",
+          "version": [
+            1,
+            6,
+            0
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ],
+      "name": "Scrabble Dict",
+      "author": "bmoraida",
+      "description": "Offline prefix word finder for Kindle Colorsoft (ENABLE word list)"
+    }
+  }
+}
