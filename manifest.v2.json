@@ -7,21 +7,22 @@
     "kobalt": {
       "artifacts": [
         {
-          "url": "https://github.com/bmoraida/kobalt-kpm/releases/download/kobalt-1.0.211785/kobalt_1.0.211785_kindlehf.kpkg",
+          "url": "https://github.com/bmoraida/kobalt-kpm/releases/download/kobalt-1.0.211787/kobalt_1.0.211787_kindlehf-kindlepw2.kpkg",
           "version": [
             1,
             0,
-            211785
+            211787
           ],
           "dependencies": [],
           "supported_platforms": [
-            "kindlehf"
+            "kindlehf",
+            "kindlepw2"
           ]
         }
       ],
       "name": "Kobalt",
       "author": "Kobalt contributors",
-      "description": "Personal Kobalt nightly build for Kindle, first-generation Colorsoft preview"
+      "description": "Personal Kobalt nightly build for Kindle, for the first-generation Colorsoft and soft-float Paperwhites"
     },
     "scrabble-dict": {
       "artifacts": [

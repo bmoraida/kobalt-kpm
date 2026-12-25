@@ -17,10 +17,10 @@ test coverage and are not a firmware requirement.
 | First-generation Colorsoft | Preview target. Firmware 5.20.1 passed emulation; 5.20.2 was reported working on hardware. |
 | Standard PW5, PW4 and the 2019 and 2022 Basics | The code has model adapters and an independent upstream ZIP path. This Colorsoft package has no validation on these devices. |
 | PW5 Signature Edition, PW6, newer Basics, Scribe and later color models | No support claim for this package. Check the exact model and firmware before adding support. |
-| PW3 on softfp firmware | Requires its separate softfp build and SDK. |
+| Paperwhite 3 on soft-float firmware | The package carries a soft-float runtime and is offered to KPM's `kindlepw2` platform. It passed emulation against stock PW3 libraries; installing it through KPM is untested. |
 
-KPM's kindlehf platform tag selects a binary ABI. It can offer the package to
-other hard-float Kindles. Check the table before installing.
+KPM's `kindlehf` and `kindlepw2` platform tags select a binary ABI. KPM can offer
+the package to other Kindles with either ABI. Check the table before installing.
 See the [KPM package documentation](https://kindlemodding.org/kindle-dev/kpm/creating-a-package.html)
 for platform labels.
 
@@ -80,9 +80,9 @@ yet been tried on a physical Kindle. Install it after `kpm update`:
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211785`. It is build 1784 of
+Manifest v2 lists one artifact, KPM version `1.0.211787`. It is build 1786 of
 the [personal Kindle branch](https://github.com/bmoraida/kobalt/tree/kindle),
-commit `9a5515af`, which carries the personal Kindle features forward onto
+commit `02988525`, which carries the personal Kindle features forward onto
 current upstream Kobalt. The About page reports it as an
 **Unofficial Kindle build**. Verify the package against
 [SHA256SUMS](SHA256SUMS).
