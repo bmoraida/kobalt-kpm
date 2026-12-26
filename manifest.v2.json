@@ -7,11 +7,11 @@
     "kobalt": {
       "artifacts": [
         {
-          "url": "https://github.com/bmoraida/kobalt-kpm/releases/download/kobalt-1.0.211788/kobalt_1.0.211788_kindlehf-kindlepw2.kpkg",
+          "url": "https://github.com/bmoraida/kobalt-kpm/releases/download/kobalt-1.0.211789/kobalt_1.0.211789_kindlehf-kindlepw2.kpkg",
           "version": [
             1,
             0,
-            211788
+            211789
           ],
           "dependencies": [],
           "supported_platforms": [

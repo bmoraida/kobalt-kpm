@@ -80,9 +80,9 @@ yet been tried on a physical Kindle. Install it after `kpm update`:
 
 ## Package source
 
-Manifest v2 lists one artifact, KPM version `1.0.211788`. It is build 1787 of
+Manifest v2 lists one artifact, KPM version `1.0.211789`. It is build 1788 of
 the [personal Kindle branch](https://github.com/bmoraida/kobalt/tree/kindle),
-commit `972f7ea3`, which carries the personal Kindle features forward onto
+commit `3fe169e8`, which carries the personal Kindle features forward onto
 current upstream Kobalt. The About page reports it as an
 **Unofficial Kindle build**. Verify the package against
 [SHA256SUMS](SHA256SUMS).
